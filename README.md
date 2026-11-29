@@ -6,8 +6,6 @@
 - I'm also a researcher using my skills to advocate for digital accessibility; studying the barriers persons living with disabilities face online and building tools to bridge the gap.
 - I know how systems are built and I'm actively learning how to protect them.
 
-- 🌱 Currently pursuing **Ethical Hacker Certification**
-
 <!-- --- -->
 
 ## Tech Stack
