@@ -53,7 +53,9 @@
 			<img src="https://img.shields.io/badge/-C-00599C?style=flat-square" alt="C"/>
             <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square" alt="JavaScript"/>
             <img src="https://img.shields.io/badge/-Assembly-000?&logo=assemblyscript" alt="Assembly"/>
-            <img src="https://img.shields.io/badge/Kotlin-2.2-green?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/> 
+            <img src="https://img.shields.io/badge/Kotlin-2.2-green?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+			<img src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff" alt="CSS"/>
+			<img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white" alt="HTML"/> 
 		</td>
 	</tr>
 	<tr>
@@ -61,6 +63,56 @@
 		<td>
 			<img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 			<img src="https://img.shields.io/badge/-MS--SQL-007396?style=flat-square&logo=microsoft-sql-server&logoColor=white" alt="MS-SQL"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>💻 Frontend</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js"/>
+			<img src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB" alt="React"/>
+			<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>🖥 Backend</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white" alt="Node.js"/>
+			<img src="https://img.shields.io/badge/express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.JS"/>
+			<img src="https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white" alt="Django"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>🔌 API Development</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/OpenRouter-94A3B8?logo=openrouter&logoColor=fff" alt="OpenRouter"/>
+			<img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white" alt="Postman"/>
+			<img src="https://img.shields.io/badge/OpenAPI-6BA539?logo=openapiinitiative&logoColor=white" alt="OpenAPI"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>🤝 Collaboration Tool</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff" alt="Jira"/>
+			<img src="https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff" alt="Slack"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>📊 Data Science</b></td>
+		<td>
+			<img src="https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff" alt="Matplotlib"/>
+			<img src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff" alt="NumPy"/>
+			<img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff" alt="Pandas"/>
+			<img src="https://custom-icon-badges.demolab.com/badge/Power%20BI-F1C912?logo=power-bi&logoColor=fff" alt="Power BI"/>
+			<img src="https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
+			<img src="https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff" alt="Tableau"/>
+		</td>
+	</tr>
+	<tr>
+		<td><b>🖥️ Operating System</b></td>
+		<td>
+			<img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff" alt="Kali Linux"/>
+			<img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+			<img src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" alt="Windows"/>
 		</td>
 	</tr>
 </table>
