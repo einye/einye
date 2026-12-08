@@ -4,7 +4,7 @@
 
 - Software Developer growing into Cybersecurity, with a focus on building technology that is secure, reliable and accessible.
 - I'm also a researcher using my skills to advocate for digital accessibility; studying the barriers persons living with disabilities face online and building tools to bridge the gap.
-- I know how systems are built and I'm actively learning how to protect them.
+- I know how systems are built and I'm actively learning how to secure them.
 
 <!-- --- -->
 
@@ -13,12 +13,6 @@
 	<tr>
 		<th align="left">Category</th>
 		<th align="left">Technologies</th>
-	</tr>
-	<tr>
-		<td><b>☁️ Cloud</b></td>
-		<td>
-			<img src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS"/>
-		</td>
 	</tr>
 	<tr>
 		<td><b>📦 Containerization</b></td>
@@ -88,7 +82,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td><b>🤝 Collaboration Tool</b></td>
+		<td><b>🤝 Collaboration Tools</b></td>
 		<td>
 			<img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff" alt="Jira"/>
 			<img src="https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff" alt="Slack"/>
@@ -106,7 +100,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td><b>🖥️ Operating System</b></td>
+		<td><b>🖥️ Operating Systems</b></td>
 		<td>
 			<img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff" alt="Kali Linux"/>
 			<img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white" alt="Ubuntu"/>
